@@ -28,3 +28,5 @@ history.json.lock
 Recherche_immo/*.log
 Scan_emails/*.log
 Timekeeping/*.log
+Timekeeping/*.csv
+Timekeeping/*.html
